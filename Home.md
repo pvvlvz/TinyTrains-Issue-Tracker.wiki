@@ -84,7 +84,6 @@ New to the mod? Read [Installation](Installation), then the [Quick Start](Quick-
 ### Development
 
 - [How It Works](How-It-Works)
-- [Building from Source](Building-from-Source)
 - [Tests](Tests)
 - [Project Layout](Project-Layout)
 - [Credits and License](Credits-and-License)
