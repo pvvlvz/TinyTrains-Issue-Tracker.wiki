@@ -49,7 +49,5 @@
 ### Development
 
 - [How It Works](How-It-Works)
-- [Building from Source](Building-from-Source)
 - [Tests](Tests)
-- [Project Layout](Project-Layout)
 - [Credits and License](Credits-and-License)

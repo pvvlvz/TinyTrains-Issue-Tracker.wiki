@@ -3,7 +3,6 @@
 Every push to `main` builds the mod automatically on GitHub. Open the repository's **Actions** tab, pick the latest
 **Build jar** run, and download the `tinytrains-<version>-<commit>.jar` file listed under **Artifacts**. You need to
 be signed in to GitHub (and able to see the repository) to download it, and GitHub keeps each build for 90 days.
-You can also [build it yourself](Building-from-Source).
 
 ## Single player
 

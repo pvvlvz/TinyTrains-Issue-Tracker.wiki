@@ -73,4 +73,4 @@ once nothing is on it. Those re-checks are saved with the world, so a rail is ne
 
 ---
 
-← [Reporting Bugs](Reporting-Bugs) · [Home](Home) · [Building from Source](Building-from-Source) →
+← [Reporting Bugs](Reporting-Bugs) · [Home](Home) · [Tests](Tests) →
