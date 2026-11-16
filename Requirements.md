@@ -9,6 +9,7 @@ There are two editions of Tiny Trains. Use the one that matches your loader and 
 | [Fabric API](https://modrinth.com/mod/fabric-api) | **0.164.0+26.3** or newer for 26.3 |
 | Java | **25** (bundled with the official launcher for 26.3) |
 | *Optional:* [squaremap](https://modrinth.com/mod/squaremap) or [Pl3xMap](https://modrinth.com/mod/pl3xmap) | squaremap **1.4.3** or Pl3xMap **26.3-557** or newer, on the server, to see trains on a web map |
+| *Optional:* [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) | Any build for 26.3, on the client, to light up trains (see [Dynamic Lights](Dynamic-Lights)) |
 
 ## NeoForge edition
 
@@ -18,6 +19,7 @@ There are two editions of Tiny Trains. Use the one that matches your loader and 
 | [NeoForge](https://neoforged.net/) | **21.1** (built and tested with **21.1.266**) |
 | Java | **21** (bundled with the official launcher for 1.21.1) |
 | *Optional:* [squaremap](https://modrinth.com/mod/squaremap) | **1.3.2** or newer for NeoForge 1.21.1, on the server, to see trains on a web map |
+| *Optional:* [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) | Any build for NeoForge 1.21.1, on the client, to light up trains (see [Dynamic Lights](Dynamic-Lights)) |
 
 The NeoForge edition needs nothing besides NeoForge: no other library mods.
 

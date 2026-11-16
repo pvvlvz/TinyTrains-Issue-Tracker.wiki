@@ -1,5 +1,8 @@
 There are no config files. Everything is set per train and per station in game.
 
+The mod comes with one optional built-in resource pack, **Tiny Trains Dynamic Lights**, which is off by default. See
+[Dynamic Lights](Dynamic-Lights).
+
 Everything visual and audible can be replaced with a resource pack:
 
 | File | Size | What |

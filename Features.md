@@ -15,6 +15,7 @@
 | 🖌️ **Paint jobs** | Locomotives come in iron white. Craft one with any of the 16 dyes for a Red, Blue, Lime… Locomotive. |
 | 🗺️ **Web maps** | With squaremap (both editions) or Pl3xMap (Fabric edition) on the server, stations and moving trains show up on the web map. |
 | 🖥️ **Server friendly** | The server decides everything. Works on dedicated servers, with many riders on one train. |
+| 💡 **Dynamic lights** | A built-in resource pack, off by default, makes trains light up the track with LambDynamicLights. |
 | 🛠️ **Operator tools** | `/tinytrains` lists every train, teleports you to one, and stops one or all. Chunk loading can be switched off per train. |
 
 ---

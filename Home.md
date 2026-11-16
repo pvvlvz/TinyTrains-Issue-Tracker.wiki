@@ -32,8 +32,8 @@ It is **passenger only** by design: no freight, no inventories, no logistics. Ju
 
 | Edition | Minecraft | Loader | Java | Release |
 |---|---|---|---|---|
-| **Fabric** | 26.3 | Fabric Loader 0.19.5+ and Fabric API | 25 | 1.0.0 beta |
-| **NeoForge** | 1.21.1 | NeoForge 21.1 (nothing else needed) | 21 | 1.0.0 alpha |
+| **Fabric** | 26.3 | Fabric Loader 0.19.5+ and Fabric API | 25 | 1.0.1 beta |
+| **NeoForge** | 1.21.1 | NeoForge 21.1 (nothing else needed) | 21 | 1.0.1 alpha |
 
 Both play the same. The few differences (web maps, chains, empty servers) are listed on
 [Requirements](Requirements). The pictures in this wiki were taken with the Fabric edition.

@@ -1,8 +1,17 @@
-Tiny Trains has no headlight of its own. If you use
-[LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) (in a version with data-driven entity lighting, for your loader), you can make the
-locomotive glow without any code by adding this file to a resource pack:
+Tiny Trains comes with a built-in resource pack, **Tiny Trains Dynamic Lights**, that makes trains light up their
+surroundings with [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights). It is off by default.
 
-`assets/tinytrains/dynamiclights/entity/locomotive.json`
+1. Install LambDynamicLights for your loader and Minecraft version. It only goes on the client.
+2. Open **Options → Resource Packs**, move **Tiny Trains Dynamic Lights** to the right-hand list and click **Done**.
+
+That's all: the locomotive now glows at light level 12 and each coach at light level 6, lighting the track as the train
+passes. Without LambDynamicLights the pack does nothing. It is client-side, so each player chooses for themselves and
+the server needs nothing.
+
+To change how bright the trains are, put your own resource pack above it with these files (0 is off, 15 is the
+brightest):
+
+`assets/tinytrains/dynamiclights/entity/locomotive.json` and `assets/tinytrains/dynamiclights/entity/coach.json`
 
 ```json
 {
@@ -10,10 +19,6 @@ locomotive glow without any code by adding this file to a resource pack:
   "luminance": 12
 }
 ```
-
-> [!NOTE]
-> This uses LambDynamicLights' data-driven entity lighting. It isn't shipped with the mod and hasn't been tested
-> together with it yet.
 
 ---
 
