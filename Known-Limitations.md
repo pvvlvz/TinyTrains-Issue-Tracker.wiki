@@ -8,7 +8,9 @@
   signals arrives later than first shown.
 - There is **one kind of locomotive and one kind of coach**. Locomotives can be painted; coaches can't.
 - Web map icons are the same for every train: they don't show its paint colour.
-- Dedicated servers **pause when empty** unless `pause-when-empty-seconds=0`.
+- Fabric edition: dedicated servers **pause when empty** unless `pause-when-empty-seconds=0`.
+- NeoForge edition: an **alpha** port. Pl3xMap isn't supported (it has no NeoForge build), and only iron chains
+  exist in 1.21.1.
 - **Not included by design:** freight, item or fluid transport, inventories, logistics.
 
 ---

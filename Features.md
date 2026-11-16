@@ -13,7 +13,7 @@
 | 🔊 **Sounds and smoke** | Rolling wheels, a departure whistle, a hiss of steam when stopping, clanking couplings, clicking switches, and chimney smoke. |
 | 🎨 **Original art** | Hand-made models and Jappa-style textures that sit happily next to vanilla blocks. |
 | 🖌️ **Paint jobs** | Locomotives come in iron white. Craft one with any of the 16 dyes for a Red, Blue, Lime… Locomotive. |
-| 🗺️ **Web maps** | With squaremap or Pl3xMap on the server, stations and moving trains show up on the web map. |
+| 🗺️ **Web maps** | With squaremap (both editions) or Pl3xMap (Fabric edition) on the server, stations and moving trains show up on the web map. |
 | 🖥️ **Server friendly** | The server decides everything. Works on dedicated servers, with many riders on one train. |
 | 🛠️ **Operator tools** | `/tinytrains` lists every train, teleports you to one, and stops one or all. Chunk loading can be switched off per train. |
 

@@ -7,7 +7,7 @@
 | Did it just stop with *"End of the line! Throttle closed."*? | The track ends or a junction is set against you. Fix the track or flip the junction, then open the throttle again. |
 | Is it an automatic train waiting at a station? | It waits the station's waiting time (up to 120 s). Check the station screen. |
 | Does it say *"Waiting for the line ahead to clear"*? | Another train has booked the single track ahead or is standing on it. See the next table. |
-| Is it on a server with nobody online? | The server is paused. See [Chunk loading](Chunk-Loading). |
+| Is it on a Fabric server with nobody online? | The server is paused. See [Chunk loading](Chunk-Loading). |
 | Did a coach's chunk fail to load? | The whole train waits until every car is loaded. It goes on by itself once the chunk loads. |
 | Is its chunk loading switched off? | Then it waits at the edge of the loaded area until a player comes near. Switch it back on in the train screen. |
 | Did a server operator stop it? | Riders would have seen *"A server operator stopped this train."* It's now in Manual mode: switch it back to Automatic or drive it. |

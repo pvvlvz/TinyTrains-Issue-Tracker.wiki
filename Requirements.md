@@ -1,3 +1,7 @@
+There are two editions of Tiny Trains. Use the one that matches your loader and Minecraft version.
+
+## Fabric edition
+
 | What | Version |
 |---|---|
 | Minecraft: Java Edition | **26.3** |
@@ -5,6 +9,27 @@
 | [Fabric API](https://modrinth.com/mod/fabric-api) | **0.164.0+26.3** or newer for 26.3 |
 | Java | **25** (bundled with the official launcher for 26.3) |
 | *Optional:* [squaremap](https://modrinth.com/mod/squaremap) or [Pl3xMap](https://modrinth.com/mod/pl3xmap) | squaremap **1.4.3** or Pl3xMap **26.3-557** or newer, on the server, to see trains on a web map |
+
+## NeoForge edition
+
+| What | Version |
+|---|---|
+| Minecraft: Java Edition | **1.21.1** |
+| [NeoForge](https://neoforged.net/) | **21.1** (built and tested with **21.1.266**) |
+| Java | **21** (bundled with the official launcher for 1.21.1) |
+| *Optional:* [squaremap](https://modrinth.com/mod/squaremap) | **1.3.2** or newer for NeoForge 1.21.1, on the server, to see trains on a web map |
+
+The NeoForge edition needs nothing besides NeoForge: no other library mods.
+
+## Differences between the editions
+
+| | Fabric | NeoForge |
+|---|---|---|
+| Web maps | squaremap and Pl3xMap | squaremap only (Pl3xMap has no NeoForge build) |
+| Chains for coupling | Iron or copper | Iron (Minecraft 1.21.1 has no copper chain) |
+| Dedicated server with nobody online | Pauses after `pause-when-empty-seconds` (60 by default), trains included | Keeps ticking, so trains keep running |
+
+Everything else (items, recipes, controls, screens, stations, schedules, safety, commands) is the same.
 
 The mod must be installed on **both** the client and the server. It adds new entities and a new block, which a
 client without the mod cannot show.

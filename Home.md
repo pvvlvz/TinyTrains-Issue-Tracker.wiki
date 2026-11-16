@@ -10,9 +10,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Minecraft-26.3-62B47A" alt="Minecraft 26.3">
-  <img src="https://img.shields.io/badge/Loader-Fabric-DBD0B4" alt="Fabric">
-  <img src="https://img.shields.io/badge/Java-25-E76F00" alt="Java 25">
+  <img src="https://img.shields.io/badge/Fabric-Minecraft%2026.3-DBD0B4" alt="Fabric edition for Minecraft 26.3">
+  <img src="https://img.shields.io/badge/NeoForge-Minecraft%201.21.1-F16436" alt="NeoForge edition for Minecraft 1.21.1">
   <img src="https://img.shields.io/badge/Side-client%20%2B%20server-4A90D9" alt="Client and server">
   <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-lightgrey" alt="All Rights Reserved">
 </p>
@@ -28,6 +27,16 @@ oncoming trains. Trains load their own chunks, so a line keeps running on the fa
 doing something else, just like on a real railway.
 
 It is **passenger only** by design: no freight, no inventories, no logistics. Just trains, people, and places to go.
+
+## Two editions
+
+| Edition | Minecraft | Loader | Java | Release |
+|---|---|---|---|---|
+| **Fabric** | 26.3 | Fabric Loader 0.19.5+ and Fabric API | 25 | 1.0.0 beta |
+| **NeoForge** | 1.21.1 | NeoForge 21.1 (nothing else needed) | 21 | 1.0.0 alpha |
+
+Both play the same. The few differences (web maps, chains, empty servers) are listed on
+[Requirements](Requirements). The pictures in this wiki were taken with the Fabric edition.
 
 ## Start here
 

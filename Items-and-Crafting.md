@@ -45,7 +45,8 @@ A stone-brick block with a blue station plate. Mine it with a pickaxe; it drops 
 <td align="center"><b>Chain</b><br>(vanilla)</td>
 <td>
 
-Any chain from the `#minecraft:chains` tag (iron or copper chains). Used up one per coupling in survival.
+A vanilla chain: iron or copper on the Fabric edition, iron on the NeoForge edition (Minecraft 1.21.1 has no
+copper chain). Used up one per coupling in survival.
 
 </td>
 </tr>

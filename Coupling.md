@@ -2,7 +2,7 @@ Trains are built by chaining coaches onto the back of a locomotive.
 
 ## To couple
 
-1. Hold a **chain** (iron or copper).
+1. Hold a **chain** (iron or copper on Fabric, iron on NeoForge).
 2. Right-click the **free coach**, then right-click the **last car of the train** (the locomotive itself if it has no
    coaches yet). The order doesn't matter: train car first, then coach, works too.
 3. The coach snaps into place exactly behind the train and one chain is used up (survival).

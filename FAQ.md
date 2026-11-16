@@ -42,7 +42,7 @@ No. Everything is set per train (train screen) and per station (station screen).
 Yes, in the train screen. The name appears as a name tag over the locomotive when you look at it.
 
 **Is it safe to use with other mods?**
-It uses vanilla rails and standard Fabric APIs and doesn't change vanilla behaviour, so it should get along with most
+It uses vanilla rails and standard Fabric or NeoForge APIs and doesn't change vanilla behaviour, so it should get along with most
 mods. It hasn't been tested with any particular mod pack.
 
 ---

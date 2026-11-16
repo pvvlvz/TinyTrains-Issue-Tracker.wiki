@@ -1,5 +1,5 @@
 Tiny Trains has no headlight of its own. If you use
-[LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) (it has a build for 26.3), you can make the
+[LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) (in a version with data-driven entity lighting, for your loader), you can make the
 locomotive glow without any code by adding this file to a resource pack:
 
 `assets/tinytrains/dynamiclights/entity/locomotive.json`

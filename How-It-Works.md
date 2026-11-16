@@ -52,6 +52,12 @@ A custom ticket type, `tinytrains:train`, with the same flags as vanilla's porta
 simulation, keeps the dimension active). The front chunk gets radius 3, other car chunks radius 2. Tickets are
 refreshed every 5 s and removed as soon as the train parks, or right away if its chunk loading is switched off.
 
+**NeoForge edition:** NeoForge forced chunks from a ticket controller, `tinytrains:train`, owned by the locomotive's
+UUID and ticking. The front chunk and its 8 neighbours are forced, plus every chunk with a car in it. They are
+released as soon as the train parks, right away if its chunk loading is switched off, and when the locomotive is
+destroyed or leaves the dimension. After a restart each train takes its own chunks back when it next ticks, and any
+no train claims within 15 s are released.
+
 ## Detector rails
 
 A small Mixin changes vanilla's detector rail check ("is a minecart on me?") to also count a train standing on the
@@ -66,10 +72,10 @@ once nothing is on it. Those re-checks are saved with the world, so a rail is ne
 | Train (coaches, path, speed, settings, schedule) | In the locomotive entity |
 | A coach's locomotive | In the coach entity |
 | Station name and waiting time | In the station block entity |
-| List of station names per dimension | Saved world data (`tinytrains:stations`) |
-| Where every train was last seen, and pending operator stops | Saved world data (`tinytrains:trains`) |
+| List of station names per dimension | Saved world data (`tinytrains:stations`; on NeoForge `data/tinytrains_stations.dat`) |
+| Where every train was last seen, and pending operator stops | Saved world data (`tinytrains:trains`; on NeoForge `data/tinytrains_trains.dat`) |
 | Next train due at a station | Not saved: trains report it about once a second |
-| Chunk tickets of running trains | Vanilla's ticket storage |
+| Chunk tickets of running trains | Vanilla's ticket storage (NeoForge: its forced chunk storage) |
 
 ---
 
