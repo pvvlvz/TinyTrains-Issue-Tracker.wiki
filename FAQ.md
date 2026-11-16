@@ -36,7 +36,11 @@ Trains work in any dimension, but cars can't use portals. Build a separate line 
 Yes. A running train carries on after a restart, even with no players nearby. Parked trains stay parked.
 
 **Is there a config file?**
-No. Everything is set per train (train screen) and per station (station screen).
+Just one, for servers: `config/tinytrains.properties` can switch [chunk loading](Chunk-Loading) off for every
+train. Everything else is set per train (train screen) and per station (station screen).
+
+**Can I play in my own language?**
+Yes, and you can add one. See [Translations](Translations).
 
 **Can I name my train?**
 Yes, in the train screen. The name appears as a name tag over the locomotive when you look at it.

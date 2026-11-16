@@ -35,6 +35,7 @@
 - [Commands](Commands)
 - [Web Maps](Web-Maps)
 - [Resource Packs](Resource-Packs)
+- [Translations](Translations)
 - [Dynamic Lights](Dynamic-Lights)
 
 ### Help

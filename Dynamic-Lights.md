@@ -22,4 +22,4 @@ brightest):
 
 ---
 
-← [Resource Packs](Resource-Packs) · [Home](Home) · [Troubleshooting](Troubleshooting) →
+← [Translations](Translations) · [Home](Home) · [Troubleshooting](Troubleshooting) →

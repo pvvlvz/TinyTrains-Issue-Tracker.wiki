@@ -1,4 +1,5 @@
-There are no config files. Everything is set per train and per station in game.
+Everything is set per train and per station in game. The one config file is a server-wide
+[chunk loading](Chunk-Loading) switch.
 
 The mod comes with one optional built-in resource pack, **Tiny Trains Dynamic Lights**, which is off by default. See
 [Dynamic Lights](Dynamic-Lights).
@@ -17,7 +18,7 @@ Everything visual and audible can be replaced with a resource pack:
 | `assets/tinytrains/textures/block/station_top.png` | 16×16 | Station block top |
 | `assets/tinytrains/textures/block/station_bottom.png` | 16×16 | Station block bottom |
 | `assets/tinytrains/sounds.json` | | Which sound files the five sound events play |
-| `assets/tinytrains/lang/*.json` | | All text, including tooltips and announcements |
+| `assets/tinytrains/lang/*.json` | | All text, including tooltips and announcements. See [Translations](Translations) |
 
 The entity models are defined in code in Blockbench's *Modded Entity* format
 (`LocomotiveModel` and `CoachModel`), so the texture layout follows their cube list. The easiest way to restyle a
@@ -49,4 +50,4 @@ standard-library Python script. Run `python tools/gen_textures.py` to regenerate
 
 ---
 
-← [Web Maps](Web-Maps) · [Home](Home) · [Dynamic Lights](Dynamic-Lights) →
+← [Web Maps](Web-Maps) · [Home](Home) · [Translations](Translations) →
