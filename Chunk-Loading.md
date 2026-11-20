@@ -14,7 +14,7 @@ Like TrainCarts, Tiny Trains trains **keep running when nobody is near them**.
 - Each train has a **Chunk loading** switch in the [train screen](Train-Screen). Switched off, the train only
   runs where players keep the world loaded: it waits at the edge of the loaded area and carries on when someone comes
   near. Operators can see every train's setting with [`/tinytrains list`](Commands).
-- **Fabric edition:** server owners can switch chunk loading off for **every** train in `config/tinytrains.properties`, which the
+- Server owners can switch chunk loading off for **every** train in `config/tinytrains.properties`, which the
   mod writes on first start. Set `train_chunk_loading=false` and restart the server. Each train's own switch is then
   ignored, and `/tinytrains list` shows chunk loading as off.
 
