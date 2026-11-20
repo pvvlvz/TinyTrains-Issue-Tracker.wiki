@@ -26,6 +26,7 @@ Right-click the station block to open the **Station** screen:
 |---|---|---|---|
 | **Station name** | up to 32 characters | `Station` | The name shown on the sign, in announcements and in schedules. |
 | **Trains wait** | 0 to 120 seconds | 5 s | How long automatic trains stand at this station before leaving. Use **−5 / −1 / +1 / +5**. |
+| **Max hold** | 0 to 60 minutes | 5:00 | Only shown when an [add-on](Add-ons) that holds trains at stations is installed. The longest such an add-on may keep a train here after its waiting time; `0` means trains are never held here. Use **−5m / −30s / +30s / +5m**. |
 
 Press **Done** to save. You need to be within 8 blocks of the station for the change to count.
 
@@ -42,6 +43,7 @@ second line counts down to the next train:
 | *Next: Bluebell arriving* | It's due now: braking into the platform, or held up on the way. |
 | *Bluebell departs in 5 s* | Bluebell is standing at the platform and leaves in 5 seconds. |
 | *Bluebell departing* | It's leaving now. |
+| *Bluebell waiting to depart* | An [add-on](Add-ons) is keeping Bluebell at the platform. It leaves when the add-on lets it go, or after the station's **Max hold** time. |
 
 - Times over a minute show as `2:05`. A train without a name shows as *Train*.
 - Only **automatic** trains appear. They tell the station they're heading for when they'll get there about once a

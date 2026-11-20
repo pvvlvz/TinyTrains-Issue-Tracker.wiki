@@ -27,4 +27,4 @@ Tiny Trains: 2 train(s). Click one to teleport.
 
 ---
 
-← [Multiplayer](Multiplayer) · [Home](Home) · [Web Maps](Web-Maps) →
+← [Multiplayer](Multiplayer) · [Home](Home) · [Web Maps and Diorama](Web-Maps) →

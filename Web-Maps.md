@@ -5,7 +5,7 @@ layers appear.
 | Edition | Supported web maps |
 |---|---|
 | Fabric (26.3) | squaremap 1.4.3+ and Pl3xMap 26.3-557+ |
-| NeoForge (1.21.1) | squaremap 1.3.2+ only. Pl3xMap has no NeoForge build. |
+| NeoForge (1.21.1) | squaremap 1.3.2+ |
 
 | Layer | Shows | Hover |
 |---|---|---|
@@ -26,6 +26,17 @@ layers appear.
 - Neither map mod is required. Without them Tiny Trains works exactly the same. The map mods only go on the server;
   Tiny Trains itself is still needed on both the server and every client.
 
+## Diorama
+
+[Diorama](https://modrinth.com/mod/diorama-map) is a minimap and world map that runs in the game. With Diorama
+**0.11.0** or newer on your client, every locomotive near you shows on Diorama's radar, on the minimap and the full
+map, with a locomotive icon and the train's name. There's nothing to set up. It works in both editions.
+
+- Only trains your game has loaded show up, the same as mobs on the radar. Far-away trains don't.
+- Stations aren't marked. Station blocks still appear on Diorama's map as part of the terrain, without their names.
+- Trains follow Diorama's settings for **passive mobs**, and you can give them a radar category of their own.
+- Diorama isn't required. Tiny Trains works exactly the same without it.
+
 ---
 
-← [Commands](Commands) · [Home](Home) · [Resource Packs](Resource-Packs) →
+← [Commands](Commands) · [Home](Home) · [Add-ons](Add-ons) →

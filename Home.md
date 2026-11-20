@@ -28,15 +28,17 @@ doing something else, just like on a real railway.
 
 It is **passenger only** by design: no freight, no inventories, no logistics. Just trains, people, and places to go.
 
+> 📦 **Want more?** [Tiny Trains: Expansion](https://www.curseforge.com/minecraft/mc-mods/tiny-trains-expansion) adds freight cars. See [Add-ons](Add-ons).
+
 ## Two editions
 
 | Edition | Minecraft | Loader | Java | Release |
 |---|---|---|---|---|
-| **Fabric** | 26.3 | Fabric Loader 0.19.5+ and Fabric API | 25 | 1.0.1 beta |
-| **NeoForge** | 1.21.1 | NeoForge 21.1 (nothing else needed) | 21 | 1.0.1 alpha |
+| **Fabric** | 26.3 | Fabric Loader 0.19.5+ and Fabric API | 25 | 1.1.0 beta |
+| **NeoForge** | 1.21.1 | NeoForge 21.1 (nothing else needed) | 21 | 1.1.0 beta |
 
 Both play the same. The few differences (web maps, chains, empty servers) are listed on
-[Requirements](Requirements). The pictures in this wiki were taken with the Fabric edition.
+[Requirements](Requirements).
 
 ## Start here
 
@@ -77,8 +79,10 @@ New to the mod? Read [Installation](Installation), then the [Quick Start](Quick-
 - [Sounds and Effects](Sounds-and-Effects)
 - [Multiplayer](Multiplayer)
 - [Commands](Commands)
-- [Web Maps](Web-Maps)
+- [Web Maps and Diorama](Web-Maps)
+- [Add-ons](Add-ons)
 - [Resource Packs](Resource-Packs)
+- [Translations](Translations)
 - [Dynamic Lights](Dynamic-Lights)
 
 ### Help

@@ -50,4 +50,4 @@ standard-library Python script. Run `python tools/gen_textures.py` to regenerate
 
 ---
 
-← [Web Maps](Web-Maps) · [Home](Home) · [Translations](Translations) →
+← [Add-ons](Add-ons) · [Home](Home) · [Translations](Translations) →

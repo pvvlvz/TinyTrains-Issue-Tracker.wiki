@@ -6,6 +6,7 @@
 | Is the throttle open but the train standing? | It's probably at a **red signal** (unpowered powered rail), behind **another train or a parked coach**, or at the **end of the track**. Look at the message above your hotbar. |
 | Did it just stop with *"End of the line! Throttle closed."*? | The track ends or a junction is set against you. Fix the track or flip the junction, then open the throttle again. |
 | Is it an automatic train waiting at a station? | It waits the station's waiting time (up to 120 s). Check the station screen. |
+| Does the sign say *"… waiting to depart"*? | An [add-on](Add-ons) is holding it, at most for the station's **Max hold** time. |
 | Does it say *"Waiting for the line ahead to clear"*? | Another train has booked the single track ahead or is standing on it. See the next table. |
 | Is it on a Fabric server with nobody online? | The server is paused. See [Chunk loading](Chunk-Loading). |
 | Did a coach's chunk fail to load? | The whole train waits until every car is loaded. It goes on by itself once the chunk loads. |

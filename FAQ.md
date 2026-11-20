@@ -42,6 +42,10 @@ train. Everything else is set per train (train screen) and per station (station 
 **Can I play in my own language?**
 Yes, and you can add one. See [Translations](Translations).
 
+**Can trains carry items?**
+Not with Tiny Trains alone: it's passenger only. [Add-ons](Add-ons) can add their own cars, like the freight cars of
+Tiny Trains: Expansion.
+
 **Can I name my train?**
 Yes, in the train screen. The name appears as a name tag over the locomotive when you look at it.
 

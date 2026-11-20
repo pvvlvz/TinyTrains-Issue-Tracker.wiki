@@ -9,11 +9,12 @@
 | 🔀 **Junctions** | Automatic trains find their way through junctions and flip the switches themselves (you can see and hear it). |
 | 🚦 **Signals and redstone** | An unpowered powered rail is a red signal that every train stops for. Trains also press detector rails, just like minecarts. |
 | 🛡️ **Collision safety** | Trains never run into or through each other. They follow at a safe distance and book single-track sections, so opposing trains meet at passing loops instead of nose to nose. |
-| 🌙 **Runs unattended** | Moving trains keep their own chunks loaded and survive restarts, so a line keeps running anywhere on the map. |
+| 🌙 **Runs unattended** | Moving trains keep their own chunks loaded and survive restarts, so a line keeps running anywhere on the map. Chunk loading can be switched off per train, or for the whole server. |
 | 🔊 **Sounds and smoke** | Rolling wheels, a departure whistle, a hiss of steam when stopping, clanking couplings, clicking switches, and chimney smoke. |
 | 🎨 **Original art** | Hand-made models and Jappa-style textures that sit happily next to vanilla blocks. |
 | 🖌️ **Paint jobs** | Locomotives come in iron white. Craft one with any of the 16 dyes for a Red, Blue, Lime… Locomotive. |
-| 🗺️ **Web maps** | With squaremap (both editions) or Pl3xMap (Fabric edition) on the server, stations and moving trains show up on the web map. |
+| 🗺️ **Maps** | With squaremap or Pl3xMap on the server, stations and moving trains show up on the web map. With Diorama, nearby trains show on its minimap and map. |
+| 🧩 **Add-ons** | Add-ons can bring their own cars and hold trains at stations, like the freight cars of [Tiny Trains: Expansion](Add-ons). |
 | 🖥️ **Server friendly** | The server decides everything. Works on dedicated servers, with many riders on one train. |
 | 💡 **Dynamic lights** | A built-in resource pack, off by default, makes trains light up the track with LambDynamicLights. |
 | 🛠️ **Operator tools** | `/tinytrains` lists every train, teleports you to one, and stops one or all. Chunk loading can be switched off per train. |

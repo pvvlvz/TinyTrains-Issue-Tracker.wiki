@@ -12,7 +12,7 @@ Minecraft 1.21.1 (see [Requirements](Requirements)).
 2. Download Fabric API for 26.3 and put the jar in your `.minecraft/mods` folder.
 3. Put the Tiny Trains Fabric jar in the same `mods` folder.
 4. Start the game with the Fabric profile. In creative mode the Locomotive, Passenger Coach and Station are in the
-   **Tools & Utilities** tab, or search for "train".
+   **Tiny Trains** and **Tools & Utilities** tabs, or search for "train".
 
 ### Dedicated server
 
@@ -29,7 +29,7 @@ Minecraft 1.21.1 (see [Requirements](Requirements)).
 1. Install NeoForge 21.1 for Minecraft 1.21.1 with the [NeoForge installer](https://neoforged.net/).
 2. Put the Tiny Trains NeoForge jar in your `.minecraft/mods` folder. No other mods are needed.
 3. Start the game with the NeoForge profile. In creative mode the Locomotive, Passenger Coach and Station are in the
-   **Tools & Utilities** tab, or search for "train".
+   **Tiny Trains** and **Tools & Utilities** tabs, or search for "train".
 
 ### Dedicated server
 

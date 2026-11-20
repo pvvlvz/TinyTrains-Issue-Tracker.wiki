@@ -6,12 +6,13 @@
 - On curves the **coupling link** is drawn straight ahead from the coach, so it may not meet the car in front exactly.
 - The station sign countdown is an estimate. It is corrected every second, but a train held up by other trains or
   signals arrives later than first shown.
-- There is **one kind of locomotive and one kind of coach**. Locomotives can be painted; coaches can't.
+- There is **one kind of locomotive and one kind of coach** ([add-ons](Add-ons) can add other cars). Locomotives can
+  be painted; coaches can't.
 - Web map icons are the same for every train: they don't show its paint colour.
+- Diorama only shows trains your game has loaded, and doesn't mark stations.
 - Fabric edition: dedicated servers **pause when empty** unless `pause-when-empty-seconds=0`.
-- NeoForge edition: an **alpha** port. Pl3xMap isn't supported (it has no NeoForge build), and only iron chains
-  exist in 1.21.1.
-- **Not included by design:** freight, item or fluid transport, inventories, logistics.
+- **Not included by design:** freight, item or fluid transport, inventories, logistics. [Add-ons](Add-ons) can add
+  them.
 
 ---
 

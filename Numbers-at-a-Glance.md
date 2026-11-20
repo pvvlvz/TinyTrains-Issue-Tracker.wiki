@@ -8,6 +8,7 @@
 | Top speed | 4 to 29 km/h (1 to 8 blocks/s), default 29 km/h |
 | Throttle | 0 to full in 5 s of holding **W** |
 | Station waiting time | 0 to 120 s, default 5 s |
+| Max hold (with add-ons that hold trains) | 0 to 60 min, default 5 min |
 | Name length | 32 characters (trains and stations) |
 | Schedule length | up to 24 stops |
 | End-of-line wait | 2 s |
